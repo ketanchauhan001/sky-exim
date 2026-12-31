@@ -1,0 +1,1 @@
+Save certificates as 1.jpg, 2.jpg ... up to 10.jpg
